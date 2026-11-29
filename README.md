@@ -1,0 +1,1 @@
+Sitio raíz de andresvallejobaldeon.github.io. Solo redirige a la web de Famenti (/famoni/) y guarda el archivo de verificación de Google Search Console, necesario para verificar el dominio de la pantalla de consentimiento de OAuth. No borrar `google303256f9c5f47995.html`.
